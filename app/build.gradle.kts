@@ -13,9 +13,15 @@ android {
         targetSdk = 36
         versionCode = 11
         versionName = "0.8.0"
+        manifestPlaceholders["appLabel"] = "Training Hub"
     }
 
     buildTypes {
+        debug {
+            applicationIdSuffix = ".d4pilot"
+            versionNameSuffix = "-d4pilot.1"
+            manifestPlaceholders["appLabel"] = "Training Hub D4 Pilot"
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
